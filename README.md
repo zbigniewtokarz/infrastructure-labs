@@ -13,9 +13,10 @@ dostępności oraz zachowania systemów w sytuacjach awaryjnych.
 - Wirtualizacja (Proxmox VE, VMware ESXi)
 - Klastry HA i systemy pamięci masowej
 - Automatyzacja (Ansible, Terraform)
-- Konteneryzacja (Docker)
-- Monitoring i bezpieczeństwo
-- Sieci komputerowe
+- Konteneryzacja i orkiestracja (Docker, Kubernetes, Rancher, RKE2)
+- Monitoring infrastruktury (Zabbix, Prometheus, Grafana)
+- SIEM, XDR (Security Onion, Velociraptor, OpenVAS)
+- zastosowanie AI w administracji IT (LLM, RAG, MCP)
 
 ## Zrealizowane testy
 
